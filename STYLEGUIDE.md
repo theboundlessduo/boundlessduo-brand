@@ -112,6 +112,7 @@ All three are open-source and free to self-host or load from Google Fonts.
 3. **Measure, not width.** Article text is capped at 68 characters (`max-width: 68ch`), whatever the viewport.
 4. **Rhythm.** `space-5` between paragraphs, `space-7` above a `section` heading, `space-6` around a figure.
 5. **`label` is always uppercased in CSS**, never typed in capitals in the markdown — so the text stays readable in RSS, in search results and when the stylesheet fails.
+6. **Type utilities carry a `t-` prefix in CSS** — `.t-hero`, `.t-title`, `.t-section`, `.t-label`. `tokens.json` keeps the bare scale names; the generated stylesheet prefixes them. The unprefixed names belong to layout (`site/main.css` uses `.hero` and `.section` as structural wrappers), and letting the two collide silently sets body copy in Fraunces — which breaks rule 1.
 
 ### 4.3 Loading
 
