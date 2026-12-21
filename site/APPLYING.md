@@ -52,8 +52,14 @@ It needs no CSS of its own. The `Prose` component in the design system is exactl
   var next = r.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   r.setAttribute('data-theme', next);
   try { localStorage.setItem('bd-theme', next); } catch (e) {}
-">Theme</button>
+"><span class="on-light">Dark</span><span class="on-dark">Light</span></button>
 ```
+
+Give it **both** labels and let `main.css` show the one that matches
+`data-theme`. Writing the label from script instead forces the markup to ship
+one of the two as a guess, and anyone on the theme it guessed wrong sees the
+word change under them once the script runs. `data-theme` is already on
+`<html>` before paint, so the CSS gets it right on the first frame.
 
 4. Commit and push. Pages rebuilds in about a minute.
 
