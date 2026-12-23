@@ -112,7 +112,9 @@ A flat vector reduction: dome, two minarets, moon, one heart, stars.
 - **Inter** for text and UI — it disappears at reading sizes, which is what long-form needs.
 - **JetBrains Mono** for code, coordinates and prices in tables.
 
-All three are open-source and free to self-host or load from Google Fonts.
+All three are open-source and free to self-host or load from Google Fonts. The snippet below loads two, not three: `--font-mono` falls back to the system mono stack, which is indistinguishable at the sizes it is used and saves a request.
+
+The `ital` axis is **not optional**. Fraunces italic sets the pull-quote, the first-hand tip on a guide row and every quote in an essay; without the axis the browser slants the roman instead, which in a face this soft reads as a rendering fault.
 
 ### 4.2 Rules
 
@@ -131,7 +133,7 @@ All three are open-source and free to self-host or load from Google Fonts.
 ```html
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 ```
 
 ---
