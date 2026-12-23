@@ -16,12 +16,17 @@ Keep them in step: when tokens change in the design system, download the regener
 | `OPTIONS.md` | The alternate colour, type and logo directions that were considered |
 | `tokens.json` | The tokens, machine-readable. The design system reads and writes this shape |
 | `tokens.css` | Generated from `tokens.json`. Drop this into a site and use the variables |
+| `site/main.css` | Shared site stylesheet for the travel collection |
+| `site/reading.css` | Stylesheet for the readingbook collection. Loads after `main.css` |
+| `site/APPLYING.md` | How a site repo wires it all up |
 | `logo/` | Every logo file, plus a comparison sheet of the crops at four sizes |
 
 ## Using it on a site
 
 1. Copy `tokens.css` into the repo and link it after the Google Fonts link.
 2. Put `data-theme="light"` on `<html>`; swap to `"dark"` for the night theme.
+   Leave `data-collection` off unless the site is the essays site, which sets
+   `data-collection="readingbook"` and also links `site/reading.css`.
 3. Write all page CSS against the variables — `var(--brand)`, `var(--space-5)`, `var(--radius-lg)`. No raw hex in a stylesheet, ever.
 4. Copy what you need from `logo/` into the site's assets folder.
 
