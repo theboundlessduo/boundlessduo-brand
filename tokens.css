@@ -1,29 +1,29 @@
 /* BoundlessDuo — generated from tokens.json */
 
 :root, [data-theme="light"] {
-  --surface-000: #faf7f2;
-  --surface-100: #ffffff;
-  --surface-200: #f0ebe2;
-  --border: #e0d8cb;
+  --surface-000: #f1ebe0;
+  --surface-100: #f9f5ed;
+  --surface-200: #e7dfd1;
+  --border: #d6cab6;
   --ink: #15213b;
   --ink-muted: #566071;
-  --ink-faint: #8a9099;
+  --ink-faint: #767c86;
   --brand: #23406e;
   --brand-strong: #15213b;
-  --brand-surface: #e9eff7;
+  --brand-surface: #e2e8f2;
   --heart: #a62f3a;
-  --heart-surface: #fbecec;
-  --sunset: #a4502a;
-  --sunset-surface: #fbf0e6;
+  --heart-surface: #f5e3e1;
+  --sunset: #9a4825;
+  --sunset-surface: #f6e8d8;
   --grove: #2d5b53;
-  --grove-surface: #e7f0ed;
+  --grove-surface: #dfe9e4;
   --dusk: #5b3f8c;
-  --dusk-surface: #f1eafa;
+  --dusk-surface: #e9e2f2;
   --moon: #cfe0ee;
   --focus: #23406e;
-  --on-accent: #faf7f2;
+  --on-accent: #f1ebe0;
   --bar-bg: #1b2a49;
-  --bar-ink: #faf7f2;
+  --bar-ink: #f1ebe0;
   --bar-ink-muted: #a9b6c7;
   --bar-line: #35486d;
   --shadow-sm: 0 1px 2px rgba(21, 33, 59, 0.06);
